@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Clash-Free Timetable Generator (Community)
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# AI-TImetable-generator
+>>>>>>> 8a0ed9f4a2b710d6db141937198b80def74d3349
